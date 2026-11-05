@@ -6,7 +6,7 @@
 :root {
   --pine: #1E4D34;
   --spruce: #2f5d4a;
-  --moss: #8fae9b;
+  --moss: #a3bfae; /* 4.9:1 on pine */
   --blaze: #C2410C;
   --summit: #F2B705;
   --lake: #2B6CB0;
@@ -93,6 +93,9 @@ section.band + section.band { padding-top: 0; }
 .ledger li { margin-bottom: 0.5em; }
 .ledger .sees { border-top: 4px solid var(--spruce); padding-top: 16px; }
 .ledger .never { border-top: 4px solid var(--blaze); padding-top: 16px; }
+@media (min-width: 760px) { .ledger.one { grid-template-columns: minmax(0, 40rem); } }
+.ledger .ours { border-top: 4px solid var(--pine); padding-top: 16px; }
+.positioning { font: 700 clamp(1.25rem, 2.6vw, 1.5rem)/1.35 var(--display); border-left: 4px solid var(--summit); padding-left: 16px; margin-top: 0.5em; }
 
 .price { font: 800 clamp(1.75rem, 4vw, 2.5rem)/1.15 var(--display); margin-bottom: 0.4em; }
 .muted { color: var(--granite); }
