@@ -122,3 +122,8 @@ footer a:hover { text-decoration: underline; }
 footer .fine { font-size: 0.84rem; font-weight: 600; opacity: 0.85; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.table-wrap { overflow-x: auto; margin: 0 0 18px; }
+.table-wrap table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+.table-wrap th, .table-wrap td { border: 1px solid rgba(0,0,0,.12); padding: 8px 10px; text-align: left; vertical-align: top; }
+.table-wrap thead th { background: var(--cream); }
