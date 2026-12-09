@@ -127,3 +127,5 @@ footer .fine { font-size: 0.84rem; font-weight: 600; opacity: 0.85; }
 .table-wrap table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 .table-wrap th, .table-wrap td { border: 1px solid rgba(0,0,0,.12); padding: 8px 10px; text-align: left; vertical-align: top; }
 .table-wrap thead th { background: var(--cream); }
+.goal { background: var(--cream); border-radius: 12px; padding: 12px 16px; font-weight: 600; }
+.tag-c { font-size: 0.8rem; font-weight: 800; color: var(--ink-soft); }
