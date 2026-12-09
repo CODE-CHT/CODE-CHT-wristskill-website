@@ -67,6 +67,7 @@ article a { text-decoration: underline; text-underline-offset: 2px; }
 
 /* idea cards inside posts, colored by category */
 .idea { border-left: 6px solid var(--cream-2); background: var(--cream); border-radius: 14px; padding: 16px 20px; margin: 0 0 16px; }
+.idea img { display: block; width: 100%; height: auto; border-radius: 10px; margin: 0 0 12px; }
 .idea h3 { margin: 0 0 4px; }
 .idea .meta { font-size: 0.88rem; font-weight: 800; color: var(--ink-soft); margin-bottom: 8px; }
 .idea ol { margin-bottom: 8px; }
