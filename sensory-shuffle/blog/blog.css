@@ -123,9 +123,25 @@ footer .fine { font-size: 0.84rem; font-weight: 600; opacity: 0.85; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-.table-wrap { overflow-x: auto; margin: 0 0 18px; }
-.table-wrap table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
-.table-wrap th, .table-wrap td { border: 1px solid rgba(0,0,0,.12); padding: 8px 10px; text-align: left; vertical-align: top; }
-.table-wrap thead th { background: var(--cream); }
 .goal { background: var(--cream); border-radius: 12px; padding: 12px 16px; font-weight: 600; }
 .tag-c { font-size: 0.8rem; font-weight: 800; color: var(--ink-soft); }
+.table-wrap { overflow-x: auto; margin: 0 0 20px; border: 1.5px solid rgba(0,0,0,.18); border-radius: 12px; background: #fff; -webkit-overflow-scrolling: touch; }
+.table-wrap table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 0.95rem; line-height: 1.45; }
+.table-wrap th, .table-wrap td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid rgba(0,0,0,.12); }
+.table-wrap td + td, .table-wrap th + th, .table-wrap th + td { border-left: 1px solid rgba(0,0,0,.12); }
+.table-wrap thead th { background: var(--cream-2); font-weight: 800; border-bottom: 1.5px solid rgba(0,0,0,.18); }
+.table-wrap tbody tr:nth-child(even) { background: var(--cream); }
+.table-wrap tbody tr:last-child > * { border-bottom: 0; }
+.table-wrap tbody td:first-child, .table-wrap tbody th { font-weight: 700; }
+@media (max-width: 600px) {
+  .table-wrap { border: 0; background: none; overflow: visible; }
+  .table-wrap table { min-width: 0; }
+  .table-wrap thead { display: none; }
+  .table-wrap tr { display: block; border: 1.5px solid rgba(0,0,0,.18); border-radius: 12px; margin: 0 0 12px; background: #fff; overflow: hidden; }
+  .table-wrap tbody tr:nth-child(even) { background: #fff; }
+  .table-wrap td, .table-wrap tbody th { display: block; border: 0; border-bottom: 1px solid rgba(0,0,0,.1); }
+  .table-wrap td + td, .table-wrap th + td { border-left: 0; }
+  .table-wrap tr > :first-child { background: var(--cream-2); }
+  .table-wrap tr > :last-child { border-bottom: 0; }
+  .table-wrap td[data-label]:not(:first-child)::before { content: attr(data-label); display: block; font-size: 0.78rem; font-weight: 800; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 2px; }
+}
