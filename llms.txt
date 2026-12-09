@@ -12,6 +12,9 @@ WristSkill (the app) measures wrist performance across six movement planes using
 - [Functional goals](https://wristskill.com/functional-goals): copyable SMART goal templates for hand therapy documentation, by injury type
 - [Ulnar-sided wrist pain](https://wristskill.com/ulnar-sided-wrist-pain): causes, mechanics, and when to seek evaluation
 - [Types of distal radius fracture](https://wristskill.com/distal-radius-fracture-types): plain-language patient guide to Colles, Smith, dorsal and volar Barton, chauffeur and die-punch fractures, the terms that appear on a wrist X-ray report, and when to be seen urgently
+- [Hand therapy after a wrist fracture](https://wristskill.com/hand-therapy-after-wrist-fracture): patient guide to when therapy starts, who a certified hand therapist is, the first visit, and questions to ask
+- [Knowledge of results vs. knowledge of performance](https://wristskill.com/knowledge-of-results-vs-knowledge-of-performance): motor learning feedback types defined, with wrist examples, for clinicians and students
+- [Blocked vs. random practice](https://wristskill.com/blocked-vs-random-practice): motor learning practice schedules with wrist and hand examples and the handwriting evidence
 - [About](https://wristskill.com/about): who builds WristSkill, research partnerships, and contact
 
 ## Family apps
