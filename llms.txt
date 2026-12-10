@@ -45,5 +45,6 @@ WristSkill (the app) measures wrist performance across six movement planes using
 
 ## Other
 
+- [Camp Upright](https://wristskill.com/ergo-game/): a team game for remote and hybrid desk staff, in development and taking pilot requests from US employers: a workstation setup quest (free fix first), a 3-day self-check, and short movement breaks; HR sees participation for groups of 5 or more, never health data; $18 per person per year; general wellness information, not medical advice
 - [Camp Upright blog](https://wristskill.com/ergo-game/blog/): home office setup for remote and hybrid teams, from an occupational therapist: a free-fixes-first workstation checklist (chair, desk, keyboard and mouse, monitor, laptop, lighting) and a note for HR on home-office stipends that pay for gear but not setup. Camp Upright, a desk setup and movement-break game for teams, is in development
 - [Projects](https://wristskill.com/projects): portfolio of shipped software — iOS apps, Chrome extensions, and web tools
