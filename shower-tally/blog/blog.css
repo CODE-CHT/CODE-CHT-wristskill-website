@@ -202,3 +202,5 @@ article table td strong { white-space: nowrap; }
 }
 .signup button:hover { filter: brightness(1.05); }
 .signup .fine { font-size: 0.85rem; color: var(--ink-soft); margin-top: 12px; line-height: 1.5; }
+.hero-shot { margin: 0 0 28px; }
+.hero-shot img { display: block; width: 100%; height: auto; border-radius: 14px; }
