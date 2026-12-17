@@ -32,22 +32,33 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://wristskill.com/#org",
+    "name": "WristSkill Labs, LLC",
+    "alternateName": ["WristSkill", "Wrist Skill Labs LLC"],
+    "url": "https://wristskill.com/",
+    "logo": "https://wristskill.com/shower-tally/assets/icon.png",
+    "founder": { "@type": "Person", "name": "Joseph Sharaya", "honorificSuffix": "OTD, OTR/L, CHT" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "@id": "https://wristskill.com/shower-tally/#app",
     "name": "Shower Tally",
+    "alternateName": ["Shower Tally: Shower Routine", "Shower Tally: Shower Tracker"],
     "operatingSystem": "iOS, Android",
     "applicationCategory": "LifestyleApplication",
     "description": "A family shower tracker: every person and pet in the household gets a card showing when they last showered and when they're due, on a real-time shared board. Free core tracker with an optional Pro subscription.",
     "offers": {
       "@type": "Offer",
       "price": "0",
-      "priceCurrency": "USD"
+      "priceCurrency": "USD",
+      "description": "Free to download. Tracks one person. An optional Pro subscription unlocks the whole household, the guided routine timer, hair-wash tracking, custom schedules and pets."
     },
-    "author": {
-      "@type": "Organization",
-      "name": "WristSkill Labs, LLC",
-      "url": "https://wristskill.com/"
-    },
+    "author": { "@id": "https://wristskill.com/#org" },
+    "publisher": { "@id": "https://wristskill.com/#org" },
     "url": "https://apps.apple.com/app/id6771989860",
     "installUrl": [
       "https://apps.apple.com/app/id6771989860",
@@ -66,7 +77,7 @@
         "name": "Is Shower Tally really free?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. You can track one person and log showers for free, forever. Pro is an optional subscription that unlocks your whole household, the guided routine timer, hair-wash tracking, custom schedules, and pets."
+          "text": "Yes. You can track one person and log showers for free. Pro is an optional subscription that unlocks your whole household, the guided routine timer, hair-wash tracking, custom schedules, and pets."
         }
       },
       {
@@ -325,6 +336,7 @@
         Every person — and pet — in your household gets a card showing when they last showered
         and when they're next due, on a real-time board the whole family shares. The core
         tracker is free, with an optional Pro upgrade for the whole household. <a href="/shower-tally/what-is-shower-tally" style="color:var(--ink);font-weight:800">Read the full description &rarr;</a>
+        Just tracking yourself? <a href="/shower-tally/forgot-if-you-showered" style="color:var(--ink);font-weight:800">See how it works for one person &rarr;</a>
       </p>
     </section>
 
@@ -352,7 +364,7 @@
 
     <section id="pricing">
       <h2 class="section-title">Free to start</h2>
-      <p class="section-sub">The core tracker is free forever. Upgrade to Pro when you want more.</p>
+      <p class="section-sub">The core tracker is free for one person. Upgrade to Pro when you want more.</p>
       <div class="pricing">
         <div class="plan">
           <div class="tier">Free</div>
@@ -383,7 +395,7 @@
     <section id="faq">
       <h2 class="section-title">Questions</h2>
       <div class="faq">
-        <details><summary>Is Shower Tally really free?</summary><p>Yes. You can track one person and log showers for free, forever. Pro is an optional subscription that unlocks your whole household, the guided routine timer, hair-wash tracking, custom schedules, and pets.</p></details>
+        <details><summary>Is Shower Tally really free?</summary><p>Yes. You can track one person and log showers for free. Pro is an optional subscription that unlocks your whole household, the guided routine timer, hair-wash tracking, custom schedules, and pets.</p></details>
         <details><summary>What devices does it work on?</summary><p>Shower Tally is available for iPhone on the App Store and for Android on Google Play.</p></details>
         <details><summary>Does everyone in the family need the app?</summary><p>Anyone with the app can log showers for the whole household, so a shared board works even if only one parent has it installed. For personal nudges, each person installs it and joins the family.</p></details>
         <details><summary>Is my family's data private?</summary><p>Only people with your family code can see your board. We don't sell it. See our <a href="https://twilight-celestite-fdb.notion.site/Shower-Tally-Privacy-Policy-36ed96d65d8e8167a465d5d5c234eb56">Privacy Policy</a> for details.</p></details>

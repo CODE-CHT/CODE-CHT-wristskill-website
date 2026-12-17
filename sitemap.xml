@@ -79,6 +79,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://wristskill.com/shower-tally/forgot-if-you-showered</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://wristskill.com/shower-tally/blog/</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
